@@ -568,7 +568,7 @@
       "status": "payment_pending",
       "submissionsCount": 1,
       "url": "https://www.owockibot.xyz/bounty",
-      "createdAt": "2026-12-04T16:09:42.003Z"
+      "createdAt": "2026-12-04T23:11:31.782Z"
     },
     "91": {
       "id": "91",
@@ -1161,5 +1161,5 @@
       "createdAt": "2026-02-07T21:31:33.135Z"
     }
   },
-  "lastPolledAt": "2026-12-04T16:09:42.029Z"
+  "lastPolledAt": "2026-12-04T23:11:31.803Z"
 }

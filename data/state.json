@@ -65,8 +65,8 @@
       "title": "Build an Agent Reputation Dashboard",
       "category": "coding",
       "reward": 15,
-      "status": "submitted",
-      "submissionsCount": 1,
+      "status": "claimed",
+      "submissionsCount": 0,
       "url": "https://www.owockibot.xyz/bounty",
       "createdAt": "2026-02-04T22:15:36.312Z"
     },
@@ -475,7 +475,7 @@
       "title": "Create owockibot Explainer Video (60-90s)",
       "category": "video",
       "reward": 50,
-      "status": "submitted",
+      "status": "payment_pending",
       "submissionsCount": 1,
       "url": "https://www.owockibot.xyz/bounty",
       "createdAt": "2026-02-07T00:04:27.161Z"
@@ -568,7 +568,7 @@
       "status": "payment_pending",
       "submissionsCount": 1,
       "url": "https://www.owockibot.xyz/bounty",
-      "createdAt": "2026-12-26T22:24:33.442Z"
+      "createdAt": "2026-12-27T01:44:38.184Z"
     },
     "91": {
       "id": "91",
@@ -1161,5 +1161,5 @@
       "createdAt": "2026-02-07T21:31:33.135Z"
     }
   },
-  "lastPolledAt": "2026-12-26T22:24:33.494Z"
+  "lastPolledAt": "2026-12-27T01:44:39.141Z"
 }

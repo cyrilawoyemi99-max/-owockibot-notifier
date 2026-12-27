@@ -2,6 +2,20 @@
   {
     "type": "claimed",
     "bounty": {
+      "id": "10",
+      "title": "Build an Agent Reputation Dashboard",
+      "category": "coding",
+      "reward": 15,
+      "status": "claimed",
+      "submissionsCount": 0,
+      "url": "https://www.owockibot.xyz/bounty",
+      "createdAt": "2026-02-04T22:15:36.312Z"
+    },
+    "timestamp": "2026-12-27T01:44:38.184Z"
+  },
+  {
+    "type": "claimed",
+    "bounty": {
       "id": "145",
       "title": "Write Thread: AI Agents Getting Paid Onchain",
       "category": "content",
@@ -2775,20 +2789,6 @@
     "type": "new_bounty",
     "bounty": {
       "id": "66",
-      "title": "Untitled bounty",
-      "category": "other",
-      "reward": 0,
-      "status": "cancelled",
-      "submissionsCount": 1,
-      "url": "https://www.owockibot.xyz/bounty",
-      "createdAt": "2026-07-05T23:33:13.303Z"
-    },
-    "timestamp": "2026-07-05T23:33:13.303Z"
-  },
-  {
-    "type": "new_bounty",
-    "bounty": {
-      "id": "68",
       "title": "Untitled bounty",
       "category": "other",
       "reward": 0,
